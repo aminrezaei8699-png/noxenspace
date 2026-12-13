@@ -1,6 +1,10 @@
 {
+  "name": "noxen-gate",
+  "version": "1.0.0",
+  "main": "ion.js",
+  "scripts": { "start": "node ion.js" },
   "dependencies": {
-    "axios": "^1.22.0",
-    "express": "^4.22.3"
+    "express": "4",
+    "axios": "1"
   }
 }
